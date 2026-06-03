@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@theme {
+  --color-slate-750: #314158;
+  --color-slate-850: #1a2436;
+  --animate-spin-slow: spin-slow 3s linear infinite;
+  --animate-fade-in: fade-in 0.3s ease-in-out;
+}
+
+@keyframes spin-slow {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes fade-in {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@layer utilities {
+  .scrollbar-none {
+    scrollbar-width: none;
+  }
+  .scrollbar-none::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+body {
+  margin: 0;
+}
+
